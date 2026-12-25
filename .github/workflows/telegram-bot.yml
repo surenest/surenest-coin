@@ -1,0 +1,63 @@
+name: Telegram Bot
+
+# Runs the SureNest NEST Telegram bot every 5 minutes.
+# Each run processes new Telegram messages once (see bot.py) and exits.
+# The bot token is read from the repository secret TELEGRAM_BOT_TOKEN.
+# Setup instructions are in README.md - never put the token in code.
+
+on:
+  schedule:
+    - cron: "*/5 * * * *" # every 5 minutes (UTC)
+  workflow_dispatch: {} # allow manual run from the Actions tab
+
+permissions:
+  contents: write # needed to commit state.json (last processed update)
+
+concurrency:
+  group: telegram-bot
+  cancel-in-progress: false
+
+jobs:
+  bot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Telegram bot (process new messages)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python bot.py
+
+      # Enquiries contain names and mobile numbers, so they are NOT
+      # committed to this public repository. Download them from the
+      # workflow run's Artifacts section instead (kept for 30 days).
+      - name: Save enquiries as artifact (private download)
+        if: hashFiles('enquiries.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: enquiries-${{ github.run_number }}
+          path: enquiries.json
+          retention-days: 30
+
+      - name: Commit bot state (offset only, no personal data)
+        run: |
+          if [ -f state.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add state.json
+            if git diff --cached --quiet; then
+              echo "No state change to commit."
+            else
+              git commit -m "Update Telegram bot state [skip ci]"
+              git push
+            fi
+          else
+            echo "No state.json yet (token secret may not be set)."
+          fi
