@@ -1,28 +1,37 @@
 <!DOCTYPE html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NEST Loyalty Program | SureNest Private Limited</title><meta name="description" content="The official NEST Loyalty Program by SureNest Private Limited, property advisory. Earn loyalty benefits on property purchases.">
+<title>NEST Loyalty Program | SureNest Private Limited</title><meta name="description" content="The official NEST Loyalty Program by SureNest Private Limited, property advisory. Earn loyalty benefits on property purchases and member tasks.">
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#17352b;background:#f6f4ee}
 h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}.top{background:#04241a;color:#e8c15a;text-align:center;padding:9px;font-size:13px;letter-spacing:1.5px}
 header{background:#063b2a;color:#fff;position:sticky;top:0;z-index:5;box-shadow:0 4px 20px #0004}.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
 .brand{display:flex;gap:14px;align-items:center}.mark{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#fff3b0,#e8c15a 55%,#9a7418);color:#3a2a05;font-weight:bold;font-size:24px;border:3px double #7a5c10}
-.brand b{font-size:21px;letter-spacing:1px}.brand small{display:block;color:#cfe5d6;letter-spacing:2px;margin-top:3px}nav a{color:#eaf4ed;text-decoration:none;margin-left:20px;font-size:14px}nav a:hover{color:#e8c15a}
+.brand b{font-size:21px;letter-spacing:1px}.brand small{display:block;color:#cfe5d6;letter-spacing:2px;margin-top:3px}nav a{color:#eaf4ed;text-decoration:none;margin-left:18px;font-size:14px}nav a:hover{color:#e8c15a}
 .hero{background:radial-gradient(900px 420px at 85% -10%,#177a58,transparent),linear-gradient(150deg,#04241a,#07503a);color:#fff;padding:76px 22px 64px;text-align:center}
 .eyebrow{color:#e8c15a;letter-spacing:3px;font-size:13px}.hero h1{font-size:clamp(38px,6vw,66px);margin:16px 0 12px}.hero h1 span{color:#e8c15a}.hero p{max-width:820px;margin:auto;line-height:1.75;color:#dcefe2;font-size:18px}
 .rate{display:inline-block;margin-top:28px;border:1px solid #e8c15a88;background:#ffffff12;border-radius:16px;padding:16px 26px;font-size:18px}.rate b{color:#e8c15a}
 .wrap{max-width:1180px;margin:auto;padding:54px 22px}section{margin-bottom:56px}.kicker{color:#9a7418;letter-spacing:2.5px;font-size:12px;font-weight:bold}h2{font-size:36px;margin:10px 0 14px;color:#063b2a}.lead{line-height:1.8;color:#41584e;max-width:880px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}.card{background:#fff;border:1px solid #e3ddca;border-top:4px solid #c9a13b;border-radius:16px;padding:26px;box-shadow:0 10px 28px #063b2a14}.card h3{margin-top:0;color:#063b2a}.card p,.card li{line-height:1.7;color:#4a5f55}.icon{font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:26px}.card{background:#fff;border:1px solid #e3ddca;border-top:4px solid #c9a13b;border-radius:16px;padding:26px;box-shadow:0 10px 28px #063b2a14}.card h3{margin-top:0;color:#063b2a}.card p{line-height:1.7;color:#4a5f55}.icon{font-size:30px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.stat{background:linear-gradient(160deg,#0a4d36,#052e20);color:#fff;border-radius:16px;padding:26px}.stat small{letter-spacing:2px;color:#bfe3cf}.num{font-size:38px;color:#e8c15a;margin-top:9px;font-family:Georgia,serif}
-.grid{display:grid;grid-template-columns:1fr 1.35fr;gap:20px}@media(max-width:860px){.grid{grid-template-columns:1fr}nav a{margin:0 14px 0 0}}
+.grid{display:grid;grid-template-columns:1fr 1.35fr;gap:20px}@media(max-width:860px){.grid,.earnGrid{grid-template-columns:1fr!important}nav a{margin:0 14px 0 0}}
 .panel{background:#fff;border:1px solid #e3ddca;border-radius:18px;padding:28px;box-shadow:0 10px 28px #063b2a14}label{display:block;font-size:14px;margin:15px 0 6px;color:#315044;font-weight:bold}
-input{width:100%;padding:13px;border-radius:10px;border:1px solid #c8d2cb;font-size:16px}button{width:100%;margin-top:20px;padding:15px;border:0;border-radius:12px;background:linear-gradient(90deg,#07503a,#0a6b4d);color:#fff;font-weight:bold;font-size:16px;cursor:pointer}button:hover{background:#063b2a}
+input{width:100%;padding:13px;border-radius:10px;border:1px solid #c8d2cb;font-size:16px}button{width:100%;margin-top:20px;padding:15px;border:0;border-radius:12px;background:linear-gradient(90deg,#07503a,#0a6b4d);color:#fff;font-weight:bold;font-size:16px;cursor:pointer}button:hover{filter:brightness(1.12)}button:disabled{opacity:.55;cursor:default}
 .preview{margin-top:14px;color:#9a7418;font-weight:bold}table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px 8px;border-bottom:1px solid #e6e2d4;text-align:left}th{color:#07503a}.del{width:auto;margin:0;padding:6px 11px;font-size:13px;background:#8c2f2f}.empty{color:#68796f;line-height:1.7}
+.earn{background:radial-gradient(800px 380px at 90% -10%,#177a58,transparent),linear-gradient(155deg,#04241a,#07503a 60%,#032117);color:#eaf4ed;border-radius:24px;padding:40px;box-shadow:0 22px 50px #063b2a33}.earn h2{color:#fff}.earn .lead{color:#cfe5d6}.earn .kicker{color:#e8c15a}
+.earnGrid{display:grid;grid-template-columns:1fr 1.25fr;gap:24px;margin-top:28px;align-items:start}.tapPanel{background:#ffffff10;border:1px solid #e8c15a55;border-radius:20px;padding:30px;text-align:center;position:relative;overflow:hidden}
+.tapPanel small{letter-spacing:2px;color:#bfe3cf}.earnBal{font-family:Georgia,serif;font-size:46px;color:#e8c15a;margin:10px 0 4px}.tapWrap{position:relative;display:inline-block;margin:18px 0 8px}
+#tapCoin{width:190px;height:190px;border-radius:50%;margin:0;padding:0;font-family:Georgia,serif;font-size:76px;color:#3a2a05;background:radial-gradient(circle at 35% 28%,#fff6c4,#e8c15a 52%,#9a7418);border:8px double #7a5c10;box-shadow:0 22px 45px #000a,inset 0 0 0 10px #ffffff33;transition:transform .12s;user-select:none;-webkit-tap-highlight-color:transparent}#tapCoin:active{transform:scale(.93)}
+@keyframes pop{0%{transform:scale(1)}45%{transform:scale(.9) rotate(-3deg)}100%{transform:scale(1)}}.pop{animation:pop .28s ease}
+@keyframes floatUp{0%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(-130px) scale(1.35)}}.floatPlus{position:absolute;top:38%;font-family:Georgia,serif;font-size:30px;font-weight:bold;color:#ffe98a;text-shadow:0 2px 10px #000;pointer-events:none;animation:floatUp .95s ease-out forwards}
+.task{display:flex;gap:16px;align-items:center;background:#ffffff10;border:1px solid #ffffff26;border-radius:16px;padding:18px;margin-bottom:14px}.task .icon{font-size:30px}.task h3{margin:0 0 5px;color:#fff;font-family:Arial,sans-serif;font-size:17px}.task p{margin:0;color:#cfe5d6;line-height:1.55;font-size:14px}.task .grow{flex:1}.reward{color:#e8c15a;font-weight:bold;white-space:nowrap}.task button{width:auto;margin:0;padding:11px 18px;background:linear-gradient(90deg,#b98a1e,#e8c15a);color:#2c2003;white-space:nowrap}
+.quizOpts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.quizOpts button{padding:8px 13px;background:#ffffff1c;color:#fff;border:1px solid #e8c15a77;font-size:14px}
+.board{background:#ffffff10;border:1px solid #e8c15a44;border-radius:20px;padding:26px;margin-top:24px}.board h3{color:#e8c15a;margin-top:0;font-size:24px}.board th{color:#e8c15a}.board td{border-color:#ffffff22}.board tr.you td{color:#ffe98a;font-weight:bold}.medal{font-size:18px}.earnNote{margin-top:20px;font-size:14px;line-height:1.7;color:#cfe5d6;border:1px solid #e8c15a55;border-radius:14px;padding:16px 18px;background:#e8c15a12}
 .terms{background:#063b2a;color:#e6f1e9;border-radius:20px;padding:36px}.terms h2{color:#e8c15a}.terms li{line-height:1.85;margin-bottom:10px}.terms b{color:#fff}
 footer{background:#02170f;color:#b9d2c2;padding:42px 22px;text-align:center;line-height:1.8}footer b{color:#e8c15a;letter-spacing:1px}
 </style></head><body>
-<div class="top">SURENEST PRIVATE LIMITED &nbsp;•&nbsp; PROPERTY ADVISORY &nbsp;•&nbsp; EST. TRUST. GUIDANCE. GROWTH.</div>
+<div class="top">SURENEST PRIVATE LIMITED &nbsp;•&nbsp; PROPERTY ADVISORY &nbsp;•&nbsp; TRUST. GUIDANCE. GROWTH.</div>
 <header><div class="nav"><div class="brand"><div class="mark">N</div><div><b>SURENEST</b><small>PRIVATE LIMITED</small></div></div>
-<nav><a href="#about">About</a><a href="#program">NEST Program</a><a href="#benefits">Benefits</a><a href="#register">Client Register</a><a href="#terms">Terms</a></nav></div></header>
+<nav><a href="#about">About</a><a href="#program">NEST Program</a><a href="#earn">Earn NEST</a><a href="#benefits">Benefits</a><a href="#register">Client Register</a><a href="#terms">Terms</a></nav></div></header>
 <div class="hero"><div class="eyebrow">OFFICIAL CLIENT LOYALTY INITIATIVE</div><h1>NEST <span>Loyalty Program</span></h1>
 <p>SureNest Private Limited is pleased to introduce the NEST Loyalty Program for our valued property clients. Jab aap SureNest ke saath apni property journey complete karte hain, aapko milta hai ek formal loyalty benefit — recorded transparently in your name.</p>
 <div class="rate">Illustrative earning rate: <b>₹1,00,000 property value = 100 NEST</b> &nbsp;•&nbsp; 1 NEST per ₹1,000</div></div>
@@ -33,13 +42,26 @@ footer{background:#02170f;color:#b9d2c2;padding:42px 22px;text-align:center;line
 <div class="card"><div class="icon">🪙</div><h3>2. NEST Credited</h3><p>NEST loyalty units are credited to the client register at the applicable rate — for example, 100 NEST on a property value of ₹1,00,000.</p></div>
 <div class="card"><div class="icon">🎁</div><h3>3. Redeem Benefits</h3><p>Accumulated NEST may be redeemed against eligible SureNest services or applicable discounts, as per the prevailing redemption policy.</p></div>
 <div class="card"><div class="icon">🔐</div><h3>4. Future Roadmap</h3><p>Any future tokenisation is subject to legal compliance, regulatory approvals and formal company announcement.</p></div></div></section>
+<section class="earn" id="earn"><div class="kicker">EARN NEST • MEMBER REWARDS</div><h2>Earn NEST Rewards</h2><p class="lead">SureNest members can earn additional NEST loyalty units by completing simple engagement tasks. Har task complete karne par NEST aapke balance mein credit hoga — apna balance neeche dekhein aur leaderboard par apni position track karein.</p>
+<div class="earnGrid"><div class="tapPanel"><small>YOUR NEST BALANCE</small><div class="earnBal" id="earnBalance">0 NEST</div><div>Tap the coin to earn</div>
+<div class="tapWrap" id="tapWrap"><button id="tapCoin" onclick="tapCoin(event)" aria-label="Tap coin to earn 1 NEST">N</button></div>
+<p style="color:#cfe5d6;line-height:1.6">+1 NEST on every tap. Your balance is saved automatically in this browser (localStorage).</p></div>
+<div>
+<div class="task"><div class="icon">📅</div><div class="grow"><h3>Daily Check-in</h3><p>Check in once every day to maintain your member streak.</p></div><div class="reward">+10 NEST</div><button id="btn-checkin" onclick="claim('checkin',10)">Complete</button></div>
+<div class="task"><div class="icon">🧠</div><div class="grow"><h3>Daily Quiz</h3><p>Question: At the illustrative rate, how much property value earns 100 NEST?</p><div class="quizOpts"><button onclick="quizAns(false)">₹10,000</button><button onclick="quizAns(true)">₹1,00,000</button><button onclick="quizAns(false)">₹10,00,000</button></div></div><div class="reward">+50 NEST</div><button id="btn-quiz" disabled>Answer</button></div>
+<div class="task"><div class="icon">👥</div><div class="grow"><h3>Refer a Friend</h3><p>Refer a friend or family member to SureNest Private Limited.</p></div><div class="reward">+100 NEST</div><button id="btn-referral" onclick="claim('referral',100)">Complete</button></div>
+<div class="task"><div class="icon">📢</div><div class="grow"><h3>Join Our Channel</h3><p>Join the official SureNest channel for project updates and member offers.</p></div><div class="reward">+25 NEST</div><button id="btn-channel" onclick="claim('channel',25)">Complete</button></div>
+<div class="task"><div class="icon">🏠</div><div class="grow"><h3>Property Enquiry</h3><p>Submit a genuine property enquiry with our advisory team.</p></div><div class="reward">+500 NEST</div><button id="btn-enquiry" onclick="claim('enquiry',500)">Complete</button></div>
+</div></div>
+<div class="board"><h3>🏆 Member Leaderboard</h3><table><tr><th>Rank</th><th>Member</th><th>NEST Balance</th></tr><tbody id="leaderboard"></tbody></table><p style="color:#bfe3cf;font-size:13px">Demo leaderboard for illustration. Your live balance is shown as “You”.</p></div>
+<div class="earnNote"><b>Please note:</b> NEST earned through tasks is a loyalty benefit only and may be redeemed against eligible SureNest services or applicable discounts as per company policy. SureNest Private Limited gives <b>no guarantee of profit, price, value or returns</b> of any kind. Tasks and rewards may be changed or withdrawn by the company at any time.</div></section>
 <section id="benefits"><div class="kicker">PROGRAMME BENEFITS</div><h2>Why clients value NEST</h2><div class="cards">
 <div class="card"><h3>Loyalty Benefit</h3><p>A formal recognition of your association with SureNest, over and above standard advisory services.</p></div>
 <div class="card"><h3>Service Redemption</h3><p>Redeem NEST towards eligible advisory, documentation and allied services, or against applicable discounts.</p></div>
 <div class="card"><h3>Transparent Records</h3><p>Every credit is recorded in the client loyalty register with property details, value and coin balance.</p></div>
 <div class="card"><h3>Priority Relationship</h3><p>Loyalty members receive priority updates on new projects, offers and client privileges.</p></div></div></section>
 <section><div class="stats"><div class="stat"><small>TOTAL NEST ISSUED</small><div class="num" id="totalIssued">0</div></div><div class="stat"><small>REGISTERED CLIENTS</small><div class="num" id="totalClients">0</div></div><div class="stat"><small>TOTAL PROPERTY VALUE</small><div class="num" id="totalValue">₹0</div></div></div></section>
-<section id="register"><div class="kicker">CLIENT LOYALTY REGISTER</div><h2>Register a client &amp; credit NEST</h2><p class="lead">For authorised use. Client details and NEST balances are saved securely in this browser (localStorage).</p>
+<section id="register"><div class="kicker">CLIENT LOYALTY REGISTER</div><h2>Register a client &amp; credit NEST</h2><p class="lead">For authorised use. Client details and NEST balances are saved in this browser (localStorage).</p>
 <div class="grid"><div class="panel"><h3 class="serif">Client Registration</h3><form id="f">
 <label>Client full name</label><input id="name" required placeholder="Full name">
 <label>Mobile number</label><input id="phone" required placeholder="10-digit mobile" inputmode="tel">
@@ -52,8 +74,8 @@ footer{background:#02170f;color:#b9d2c2;padding:42px 22px;text-align:center;line
 <li><b>Redemption:</b> NEST may be redeemed only against eligible SureNest services or applicable discounts, subject to the company's prevailing redemption policy and verification.</li>
 <li><b>Future token:</b> Any future token launch, sale or transfer facility is subject to legal compliance, regulatory requirements and a formal announcement by the company. No such facility is available at present.</li>
 <li><b>No price guarantee:</b> The company gives no guarantee of the price, value, liquidity or appreciation of NEST, and no assurance of profit or returns of any kind.</li>
-<li><b>Eligibility &amp; records:</b> Credits are applicable only on eligible, completed property transactions through SureNest Private Limited and are recorded in the client loyalty register.</li>
-<li><b>Company discretion:</b> SureNest Private Limited reserves the right to amend, suspend or discontinue the programme, earning rate or redemption terms with due notice.</li></ol>
+<li><b>Eligibility &amp; records:</b> Credits are applicable only on eligible, completed property transactions and verified member tasks, and are recorded in the client loyalty register.</li>
+<li><b>Company discretion:</b> SureNest Private Limited reserves the right to amend, suspend or discontinue the programme, earning rate, tasks or redemption terms with due notice.</li></ol>
 <p>By participating in the programme, the client acknowledges and accepts the above terms.</p></section>
 </div><footer><b>SURENEST PRIVATE LIMITED</b><br>Property Advisory • NEST Loyalty Program<br>© SureNest Private Limited. All rights reserved. Loyalty data is stored in this browser (localStorage).</footer>
 <script>
@@ -65,5 +87,16 @@ $('ledger').innerHTML=rows.length?'<table><tr><th>Client</th><th>Property</th><t
 function del(i){if(confirm('Delete this ledger entry?')){rows.splice(i,1);save();render()}}
 $('value').oninput=e=>$('preview').textContent='NEST to be credited: '+coins(e.target.value).toLocaleString('en-IN')+' NEST';
 $('f').onsubmit=e=>{e.preventDefault();const v=+$('value').value;rows.unshift({name:$('name').value.trim(),phone:$('phone').value.trim(),prop:$('prop').value.trim(),value:v,coins:coins(v),date:new Date().toLocaleDateString('en-GB')});save();render();e.target.reset();$('preview').textContent='NEST to be credited: 0 NEST';alert('Client registered and NEST credited successfully.')};
-render();
+const EKEY='surenest_nest_earn_v1';let earn=JSON.parse(localStorage.getItem(EKEY)||'{"balance":0,"done":{},"checkin":""}');
+function saveEarn(){localStorage.setItem(EKEY,JSON.stringify(earn))}
+const demo=[['Aarav Mehta',12450],['Priya Sharma',10980],['Rohit Verma',9640],['Sneha Patil',8720],['Vikram Singh',7510]];
+function renderEarn(){$('earnBalance').textContent=earn.balance.toLocaleString('en-IN')+' NEST';const today=new Date().toDateString();
+[['checkin',earn.checkin===today],['quiz',earn.done.quiz],['referral',earn.done.referral],['channel',earn.done.channel],['enquiry',earn.done.enquiry]].forEach(([id,done])=>{const b=$('btn-'+id);if(done){b.disabled=true;b.textContent='Completed ✓'}});
+const board=[...demo.map(([n,v])=>({n,v})),{n:'You',v:earn.balance,you:true}].sort((a,b)=>b.v-a.v);const medals=['🥇','🥈','🥉'];
+$('leaderboard').innerHTML=board.map((r,i)=>'<tr class="'+(r.you?'you':'')+'"><td><span class="medal">'+(medals[i]||('#'+(i+1)))+'</span></td><td>'+r.n+'</td><td>'+r.v.toLocaleString('en-IN')+' NEST</td></tr>').join('')}
+function credit(amount){earn.balance+=amount;saveEarn();renderEarn()}
+function claim(id,amount){if(id==='checkin'){const today=new Date().toDateString();if(earn.checkin===today)return;earn.checkin=today}else{if(earn.done[id])return;earn.done[id]=true}credit(amount);alert('Task completed. +'+amount+' NEST credited to your balance.')}
+function quizAns(ok){if(earn.done.quiz)return;if(!ok){alert('Incorrect answer. Please try again.');return}earn.done.quiz=true;credit(50);alert('Correct answer. +50 NEST credited to your balance.')}
+function tapCoin(e){credit(1);const coin=$('tapCoin');coin.classList.remove('pop');void coin.offsetWidth;coin.classList.add('pop');const s=document.createElement('span');s.className='floatPlus';s.textContent='+1';s.style.left=(35+Math.random()*45)+'%';$('tapWrap').appendChild(s);setTimeout(()=>s.remove(),980)}
+render();renderEarn();
 </script></body></html>
